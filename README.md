@@ -1,7 +1,7 @@
 
-# Mohammad Mansour Al-Ajl
+# Mohammad Mansour
 
-### Software Engineer | .NET Backend Developer | AI-Assisted Development
+### Software Engineer | .NET Developer | Back-End Developer
 
 <p align="left">
   <img src="https://img.shields.io/badge/Backend_Engineering-0A66C2?style=flat-square" />
@@ -11,11 +11,7 @@
   <img src="https://img.shields.io/badge/Amman-Jordan-00875A?style=flat-square" />
 </p>
 
-I am a Software Engineer at **Xocialive**, focused on building secure, scalable backend services and enterprise applications using the .NET ecosystem.
-
-My experience includes designing RESTful APIs, implementing authentication and authorization solutions, integrating microservices, developing API gateway capabilities, and building centralized auditing mechanisms.
-
-I am also interested in AI-assisted software development, AI agents, and integrating intelligent tools into engineering workflows to improve productivity and automate development tasks.
+I'm a Software Engineer at **Xocialive** in Amman, Jordan, building secure, scalable backend services and REST APIs with C#, ASP.NET Core and SQL Server. I work on an enterprise platform project built on microservices, where I cover authentication and authorization, the API gateway, API management and centralized auditing. I'm also interested in AI-assisted development and AI agents, and in using them to automate engineering tasks and improve productivity.
 
 - 💻 Backend development with C#, ASP.NET Core and EF Core.
 - 🏗️ Microservices, RESTful APIs and software architecture.
@@ -125,16 +121,6 @@ I am also interested in AI-assisted software development, AI agents, and integra
 | **DevOps** | Docker, Docker Compose, Azure DevOps, CI/CD, Git, Traefik |
 | **Frontend** | React, TypeScript, JavaScript, HTML5, CSS3 |
 | **AI & Development Tools** | AI-Assisted Development, MCP, Plugins, Skills, AI Agents, Tool Calling |
-
----
-
-## 🎓 Education
-
-**Bachelor's Degree in Computer Science**
-
-The University of Jordan | 2021 – 2025
-
-GPA: 3.62 / 4.00
 
 ---
 
