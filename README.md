@@ -73,11 +73,12 @@ I am also interested in AI-assisted software development, AI agents, and integra
   <img src="https://skillicons.dev/icons?i=react,ts,js,html,css" alt="React, TypeScript, JavaScript, HTML and CSS" />
 </p>
 
+
 ### Databases & Data Management
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=mssql,mongodb" alt="Microsoft SQL Server and MongoDB" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=microsoftsqlserver&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white" alt="Oracle Database" />
   <img src="https://img.shields.io/badge/SSMS-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" alt="SQL Server Management Studio" />
 </p>
@@ -88,6 +89,7 @@ I am also interested in AI-assisted software development, AI agents, and integra
 - Oracle Database.
 - MongoDB.
 - Entity Framework Core & Dapper.
+
 
 ### DevOps & Development Tools
 
