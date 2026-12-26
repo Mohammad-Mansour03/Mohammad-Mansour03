@@ -138,15 +138,6 @@ The University of Jordan | 2021 – 2025
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mohammad-Mansour03&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohammad-Mansour03&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Most Used Languages" />
-</p>
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in connecting with software engineers, discussing technical challenges, sharing knowledge, and exploring new opportunities in backend and .NET engineering.
