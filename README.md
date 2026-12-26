@@ -1,5 +1,5 @@
 
-# Mohammad Mansour Al-Ajl
+# Mohammad Mansour
 
 ### Backend Software Engineer | .NET Developer | AI-Assisted Development
 
@@ -90,7 +90,6 @@ I'm also interested in AI-assisted software development, AI agents, and integrat
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Model_Context_Protocol-5A45FF?style=for-the-badge" />
   <img src="https://img.shields.io/badge/AI_Agents-0066FF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLM_Integration-8A2BE2?style=for-the-badge" />
 </p>
 
 - AI-assisted software development and coding workflows.
