@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mohammad Mansour👋
 
-<!--
-**Mohammad-Mansour03/Mohammad-Mansour03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | .NET Developer
 
-Here are some ideas to get you started:
+I'm a Software Engineer at **Xocialive**, focused on building scalable backend services and modern web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy designing and developing secure RESTful APIs, working with microservices architectures, and solving real-world engineering challenges.
+
+- 💻 Specialized in **C#, ASP.NET Core, and Entity Framework Core**
+- 🏗️ Experienced with **Microservices and RESTful APIs**
+- 🗄️ Working with **SQL Server, Oracle, and MongoDB**
+- 🌐 Familiar with **React and TypeScript**
+- 🔐 Interested in **Software Architecture, Security, and Distributed Systems**
+- 📍 Based in Amman, Jordan
+
