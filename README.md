@@ -1,7 +1,7 @@
 
-# Mohammad Mansour
+# Mohammad Mansour Al-Ajl
 
-### Backend Software Engineer | .NET Developer | AI-Assisted Development
+### Software Engineer | .NET Backend Developer | AI-Assisted Development
 
 <p align="left">
   <img src="https://img.shields.io/badge/Backend_Engineering-0A66C2?style=flat-square" />
@@ -15,7 +15,7 @@ I am a Software Engineer at **Xocialive**, focused on building secure, scalable 
 
 My experience includes designing RESTful APIs, implementing authentication and authorization solutions, integrating microservices, developing API gateway capabilities, and building centralized auditing mechanisms.
 
-I'm also interested in AI-assisted software development, AI agents, and integrating intelligent tools into engineering workflows to improve productivity and automate development tasks.
+I am also interested in AI-assisted software development, AI agents, and integrating intelligent tools into engineering workflows to improve productivity and automate development tasks.
 
 - 💻 Backend development with C#, ASP.NET Core and EF Core.
 - 🏗️ Microservices, RESTful APIs and software architecture.
@@ -75,16 +75,17 @@ I'm also interested in AI-assisted software development, AI agents, and integrat
 ### Databases & Data Management
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mssql,mongodb,postgres,redis" alt="SQL Server, MongoDB, PostgreSQL and Redis" />
+  <img src="https://skillicons.dev/icons?i=mssql,mongodb" alt="SQL Server and MongoDB" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white" alt="Oracle Database" />
 </p>
 
 ### DevOps & Development Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,azure,git,github,postman,vscode,linux" alt="Docker, Azure, Git, GitHub, Postman, VS Code and Linux" />
+  <img src="https://skillicons.dev/icons?i=docker,azure,git,github,postman,vscode" alt="Docker, Azure, Git, GitHub, Postman and VS Code" />
 </p>
 
-### AI & Agentic Development
+### AI Tools & Agentic Workflows
 
 <p align="left">
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
@@ -93,11 +94,10 @@ I'm also interested in AI-assisted software development, AI agents, and integrat
 </p>
 
 - AI-assisted software development and coding workflows.
-- AI agents, agentic workflows and tool calling.
+- Exploring AI agents, agentic workflows and tool calling.
 - AI tool integrations through Plugins, Skills and MCP.
-- LLM integration and API-based AI capabilities.
-- Prompt engineering and workflow automation.
 - Using AI for code generation, debugging, technical research and documentation.
+- Exploring LLM integrations and workflow automation.
 
 ---
 
@@ -109,10 +109,10 @@ I'm also interested in AI-assisted software development, AI agents, and integrat
 | **Architecture** | Microservices, Clean Architecture, CQRS, SOLID, Design Patterns, Dependency Injection |
 | **Security** | OAuth 2.0, OpenID Connect, JWT, Keycloak, ADFS, RBAC, Claims-Based Authorization |
 | **API Management** | YARP, Reverse Proxy, Dynamic Routing, OpenAPI, Swagger |
-| **Databases** | SQL Server, Oracle, MongoDB, PostgreSQL, Redis |
-| **DevOps** | Docker, Docker Compose, Azure DevOps, CI/CD, Git, Traefik, Harbor, Portainer |
+| **Databases** | SQL Server, Oracle, MongoDB |
+| **DevOps** | Docker, Docker Compose, Azure DevOps, CI/CD, Git, Traefik |
 | **Frontend** | React, TypeScript, JavaScript, HTML5, CSS3 |
-| **AI Engineering** | LLMs, AI Agents, MCP, Plugins, Skills, Tool Calling, Prompt Engineering, Workflow Automation |
+| **AI & Development Tools** | AI-Assisted Development, MCP, Plugins, Skills, AI Agents, Tool Calling |
 
 ---
 
@@ -121,6 +121,8 @@ I'm also interested in AI-assisted software development, AI agents, and integrat
 **Bachelor's Degree in Computer Science**
 
 The University of Jordan | 2021 – 2025
+
+GPA: 3.62 / 4.00
 
 ---
 
