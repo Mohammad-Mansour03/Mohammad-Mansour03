@@ -20,6 +20,7 @@ I am also interested in AI-assisted software development, AI agents, and integra
 - 💻 Backend development with C#, ASP.NET Core and EF Core.
 - 🏗️ Microservices, RESTful APIs and software architecture.
 - 🔐 Authentication, authorization and identity management.
+- 🗄️ SQL, SQL Server, SSMS, Oracle and MongoDB.
 - 🤖 AI tools, AI agents, Plugins, Skills and MCP.
 - 🐳 Docker, Azure DevOps and CI/CD.
 - 📍 Amman, Jordan.
@@ -47,7 +48,7 @@ I am also interested in AI-assisted software development, AI agents, and integra
 - **Authentication & Identity Management:** OAuth 2.0, OpenID Connect (OIDC), JWT, Keycloak and ADFS integrations.
 - **API Gateway Development:** Dynamic routing, request transformations and reverse proxy capabilities using YARP.
 - **Authorization & Access Control:** Role-Based Access Control (RBAC), claims-based authorization and centralized permission management.
-- **Centralized Auditing:** Developing auditing mechanisms using ASP.NET Core, EF Core, SQL Server and MongoDB, with application-level data isolation.
+- **Centralized Auditing:** Developing auditing mechanisms using ASP.NET Core, EF Core, SQL Server and MongoDB.
 - **API Management:** Processing OpenAPI specifications and managing API endpoints, schemas and service metadata.
 - **Microservices Integration:** Developing and integrating backend services through secure and maintainable APIs.
 - **DevOps & Deployment:** Docker, Docker Compose and Azure DevOps CI/CD pipelines.
@@ -75,9 +76,18 @@ I am also interested in AI-assisted software development, AI agents, and integra
 ### Databases & Data Management
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mssql,mongodb" alt="SQL Server and MongoDB" />
+  <img src="https://skillicons.dev/icons?i=mssql,mongodb" alt="Microsoft SQL Server and MongoDB" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white" alt="Oracle Database" />
+  <img src="https://img.shields.io/badge/SSMS-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" alt="SQL Server Management Studio" />
 </p>
+
+- SQL queries, Joins, Views and Stored Procedures.
+- Database Design, Indexing and Query Optimization.
+- Microsoft SQL Server & SQL Server Management Studio (SSMS).
+- Oracle Database.
+- MongoDB.
+- Entity Framework Core & Dapper.
 
 ### DevOps & Development Tools
 
@@ -109,7 +119,7 @@ I am also interested in AI-assisted software development, AI agents, and integra
 | **Architecture** | Microservices, Clean Architecture, CQRS, SOLID, Design Patterns, Dependency Injection |
 | **Security** | OAuth 2.0, OpenID Connect, JWT, Keycloak, ADFS, RBAC, Claims-Based Authorization |
 | **API Management** | YARP, Reverse Proxy, Dynamic Routing, OpenAPI, Swagger |
-| **Databases** | SQL Server, Oracle, MongoDB |
+| **Databases** | SQL, Microsoft SQL Server, SSMS, Oracle, MongoDB, EF Core, Dapper, Stored Procedures, Indexing & Query Optimization |
 | **DevOps** | Docker, Docker Compose, Azure DevOps, CI/CD, Git, Traefik |
 | **Frontend** | React, TypeScript, JavaScript, HTML5, CSS3 |
 | **AI & Development Tools** | AI-Assisted Development, MCP, Plugins, Skills, AI Agents, Tool Calling |
